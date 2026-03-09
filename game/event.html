@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game</title>
+    <link rel="stylesheet" href="event.css">
+    <script src="event.js"></script>
+    <script src="https://kit.fontawesome.com/c4b356fc4f.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="main">
+        <div class="content">
+            <div class = "point">
+            <div class="score">
+                <p><i class="fa-solid fa-crown" style="color: #3b4161;"></i> You</p>
+                <p>score</p>
+                <p id="me"></p>
+                <p id="player1"></p>
+            </div>
+            <div class="score1"><p id="winner"></p></div>
+            <div class="score">
+                <p><i class="fa-solid fa-robot" style="color: #3b4161;"></i>  Bot</p>
+                <p>Score</p>
+                <p id="bot"></p>
+                <p id="com"></p>
+            </div>
+        </div>
+            <div style="padding: 8px"><center><p id="final"></p></center></div>
+        </div>
+        <div class="container">
+            <button id ="stone" onclick="rock()"></button>
+            <button id = "metal" onclick="scissor()"></button>
+            <button id ="note" onclick="paper()"></button>
+            <button id ="live" onclick="lizard()"></button>
+            <button id ="human" onclick="spock()"></button>
+        </div>
+    </div>
+</body>
+</html>

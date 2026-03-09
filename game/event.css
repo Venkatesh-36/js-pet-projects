@@ -1,0 +1,114 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.main{
+    height: 100vh;
+    width: 100vw;
+    color: white;
+    background-color: #1C2C4D;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 100px;
+}
+.container{
+    width: 40%;
+    height: 50%;
+    background-color: #1C2C4D;
+    background-image: url("pictures/bg-pentagon.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 120px;
+}
+button{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+#human{
+    border: 15px solid  #39BBCC;
+    background-image: url("pictures/icon-spock.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    position:absolute;
+    top: 480px;
+    left: 760px;
+}
+#stone{
+    border:15px solid #E13E5C;
+    background-image: url("pictures/icon-rock.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    position:absolute;
+    top: 670px;
+    left: 980px;
+}
+#metal{
+   border:15px solid #E6A518;
+   background-image: url("pictures/icon-scissors.svg");
+   background-repeat: no-repeat;
+   background-position: center;
+   position:absolute;
+   top: 380px;
+   left: 900px;
+}
+#note{
+   border : 15px solid #516FF9;
+   background-image: url("pictures/icon-paper.svg");
+   background-repeat: no-repeat;
+   background-position: center;
+   position:absolute;
+   left: 1040px;
+   top: 480px;
+}
+#live{
+    border:15px solid #8250E0;
+    background-image: url("pictures/icon-lizard.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    position:absolute;
+    top: 670px;
+    left: 810px;
+}
+.content{
+    border: 2px solid white;
+    border-radius: 20px;
+    width: 500px;
+    height: 150px;
+    padding: 5px;
+    background-color: #FFCC33;
+}
+.score{
+    color: #3B4161;
+    background-color: white;
+    width: 120px;
+    text-align: center;
+    border-radius: 5px;
+    padding: 5px;
+}
+#me,#bot{
+    font-size: 20px;
+    font-weight: bolder;
+}
+.point{
+    display: flex;
+    justify-content: space-around;
+}
+.score1{
+    color: white;
+    width: 120px;
+    text-align: center;
+    border-radius: 5px;
+    padding: 5px;
+    margin:auto 0;
+}
+#final{
+    font-weight: bold;
+    font-size: 20px;
+}
+#winner{
+    font-weight: bold;
+    font-size: 20px;
+}
